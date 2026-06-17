@@ -1,0 +1,323 @@
+/* ============================================
+   Samuel Murimi — Personal Website Stylesheet
+   Professional palette: deep navy, slate blue, warm gold accent
+   ============================================ */
+
+:root {
+  --navy: #102542;
+  --navy-dark: #0a1830;
+  --slate-blue: #2e5a8c;
+  --sky: #4f8fc0;
+  --gold: #d4a13d;
+  --gold-light: #f0c97a;
+  --cream: #f7f5f0;
+  --white: #ffffff;
+  --text-dark: #1c2a3a;
+  --text-muted: #5a6b7d;
+  --border-light: #e2e6ea;
+  --shadow: 0 4px 18px rgba(16, 37, 66, 0.12);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--cream);
+  color: var(--text-dark);
+  line-height: 1.7;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: var(--slate-blue);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--gold);
+  text-decoration: underline;
+}
+
+/* ---------- Header / Navigation ---------- */
+header {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 100%);
+  color: var(--white);
+  padding: 1.2rem 1.5rem;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.site-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.site-title span {
+  color: var(--gold-light);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.8rem;
+}
+
+nav a {
+  color: var(--white);
+  font-weight: 600;
+  font-size: 0.98rem;
+  padding: 0.3rem 0.1rem;
+  border-bottom: 2px solid transparent;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--gold-light);
+  border-bottom: 2px solid var(--gold-light);
+  text-decoration: none;
+}
+
+/* ---------- Hero Section ---------- */
+.hero {
+  background: linear-gradient(135deg, var(--slate-blue) 0%, var(--navy) 100%);
+  color: var(--white);
+  padding: 3.5rem 1.5rem;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  color: var(--gold-light);
+  font-weight: 500;
+}
+
+/* ---------- Main Content Container ---------- */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 3rem;
+}
+
+section {
+  background: var(--white);
+  border-radius: 10px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow);
+  border-top: 4px solid var(--gold);
+}
+
+h2 {
+  color: var(--navy);
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid var(--border-light);
+  padding-bottom: 0.5rem;
+}
+
+h3 {
+  color: var(--slate-blue);
+  font-size: 1.2rem;
+  margin: 1.2rem 0 0.6rem;
+}
+
+p {
+  margin-bottom: 1rem;
+  color: var(--text-dark);
+}
+
+/* ---------- Profile Image Layout ---------- */
+.profile-flex {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.profile-flex .profile-img-wrap {
+  flex: 0 0 260px;
+  text-align: center;
+}
+
+.profile-flex .profile-img-wrap img {
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  border: 3px solid var(--gold);
+}
+
+.profile-flex .profile-text {
+  flex: 1 1 350px;
+  min-width: 280px;
+}
+
+.img-caption {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+
+/* ---------- Lists ---------- */
+ul.styled-list,
+ol.styled-list {
+  margin: 0.8rem 0 1.2rem 1.4rem;
+}
+
+ul.styled-list li,
+ol.styled-list li {
+  margin-bottom: 0.5rem;
+  padding-left: 0.3rem;
+}
+
+ul.styled-list li::marker {
+  color: var(--gold);
+  font-weight: bold;
+}
+
+.two-col-lists {
+  display: flex;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+}
+
+.two-col-lists > div {
+  flex: 1 1 250px;
+}
+
+/* ---------- Table ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0 1.5rem;
+  overflow-x: auto;
+  display: block;
+}
+
+@media (min-width: 600px) {
+  table {
+    display: table;
+  }
+}
+
+table caption {
+  text-align: left;
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: 0.6rem;
+  font-size: 1.05rem;
+}
+
+th, td {
+  border: 1px solid var(--border-light);
+  padding: 0.75rem 1rem;
+  text-align: left;
+}
+
+th {
+  background-color: var(--navy);
+  color: var(--white);
+  font-weight: 600;
+}
+
+tr:nth-child(even) {
+  background-color: var(--cream);
+}
+
+tr:hover {
+  background-color: #eef3f8;
+}
+
+/* ---------- Contact Section ---------- */
+.contact-box {
+  background: var(--cream);
+  border-radius: 8px;
+  padding: 1.5rem;
+  border-left: 4px solid var(--gold);
+}
+
+.contact-box p {
+  font-size: 1.05rem;
+  margin-bottom: 0.7rem;
+}
+
+.contact-box a {
+  font-weight: 600;
+}
+
+.back-home {
+  display: inline-block;
+  margin-top: 1rem;
+  background-color: var(--navy);
+  color: var(--white);
+  padding: 0.6rem 1.3rem;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.back-home:hover {
+  background-color: var(--gold);
+  color: var(--navy-dark);
+  text-decoration: none;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background-color: var(--navy-dark);
+  color: var(--white);
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: var(--gold-light);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 700px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  nav ul {
+    gap: 1.1rem;
+    flex-wrap: wrap;
+  }
+  .hero h1 {
+    font-size: 1.7rem;
+  }
+  section {
+    padding: 1.4rem;
+  }
+}
